@@ -22,6 +22,3 @@ My Approach to Software Design
 
 My approach to software design is to first understand the client’s goals, then identify the users, requirements, and major system functions. In the future, I would continue using techniques such as requirement gathering, use case diagrams, activity diagrams, sequence diagrams, and class diagrams to analyze and design systems.
 
-AI Usage Acknowledgment
-
-I used generative AI tools to help organize my reflection and improve the clarity of my writing. The final content was reviewed and edited by me to make sure it matched my understanding of the DriverPass project and my coursework.
